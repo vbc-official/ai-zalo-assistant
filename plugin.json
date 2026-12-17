@@ -1,6 +1,6 @@
 {
   "name": "ai-zalo-assistant",
-  "displayName": "AI Zalo Assistant - Soạn câu trả lời cho khách hàng trên Zalo",
+  "displayName": "AI Zalo Assistant - Draft customer support replies for Zalo OA and chat | Soạn câu trả lời cho khách hàng trên Zalo",
   "version": "1.0.0",
   "author": {
     "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-zalo-assistant",
   "homepage": "https://github.com/vbc-official/ai-zalo-assistant",
-  "description": "Soạn câu trả lời cho khách hàng trên Zalo. Dành cho Đội chăm sóc khách hàng.",
+  "description": "Draft customer support replies for Zalo OA and chat. Soạn câu trả lời cho khách hàng trên Zalo. Target: Customer Support / Đội chăm sóc khách hàng.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Khách hàng nhắn tin qua Zalo OA hoặc Zalo cá nhân hỏi thông tin sản phẩm, giá bán, phí vận chuyển, tồn kho hoặc chính sách bảo hành",

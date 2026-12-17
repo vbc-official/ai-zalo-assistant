@@ -13,6 +13,8 @@ metadata:
 
 # AI Zalo Assistant
 
+> **Language Rule / Quy tắc ngôn ngữ:** Respond in the user's language (English or Vietnamese) or bilingually when requested.
+
 Trợ lý soạn thảo phản hồi và kịch bản chăm sóc khách hàng chuyên biệt cho nền tảng Zalo (Zalo OA & Zalo cá nhân) tại thị trường Việt Nam. Tập trung vào tốc độ phản hồi, sự gần gũi đúng mực, tỷ lệ chuyển đổi đơn hàng và tuân thủ quy định nhắn tin của Zalo.
 
 ## Khi nào kích hoạt (When to Use)

@@ -1,12 +1,13 @@
 # AI Zalo Assistant
 
-> **Soạn câu trả lời cho khách hàng trên Zalo.** - Dành cho **Đội chăm sóc khách hàng** | Phân nhóm: **Việt Nam** | Danh mục: `E-commerce, Automation, Made for Vietnam`
+> **EN:** Draft customer support replies for Zalo OA and chat | **VI:** Soạn câu trả lời cho khách hàng trên Zalo
+> **Target Users / Đối tượng:** Customer Support / Đội chăm sóc khách hàng | **Group:** Việt Nam | **Categories:** `E-commerce, Automation, Made for Vietnam`
 
-Soạn câu trả lời cho khách hàng trên Zalo.
+Draft customer support replies for Zalo OA and chat. Soạn câu trả lời cho khách hàng trên Zalo.
 
 ---
 
-## Khi nào sử dụng (When to Use)
+## When to Use / Khi nào sử dụng
 
 - Khách hàng nhắn tin qua Zalo OA hoặc Zalo cá nhân hỏi thông tin sản phẩm, giá bán, phí vận chuyển, tồn kho hoặc chính sách bảo hành.
 - Cần soạn kịch bản tư vấn chốt đơn nhanh, gửi link thanh toán/xác nhận địa chỉ giao hàng.
@@ -14,7 +15,7 @@ Soạn câu trả lời cho khách hàng trên Zalo.
 - Cần thiết kế mẫu tin nhắn **ZNS (Zalo Notification Service)** thông báo xác nhận đơn, giao hàng thành công, nhắc lịch hẹn hoặc tái mua hàng.
 - Cần xây dựng bộ **auto-reply**, gắn thẻ phân loại khách hàng (tags) và chuỗi tin nhắn **follow-up** sau 24h-72h nếu khách chưa phản hồi.
 
-## Quy trình thực hiện (Workflow)
+## Workflow / Quy trình thực hiện
 
 1. **Phân tích ngữ cảnh & cảm xúc khách hàng**:
 2. **Chọn đúng văn phong & độ dài chuẩn Zalo**:
@@ -22,30 +23,30 @@ Soạn câu trả lời cho khách hàng trên Zalo.
 4. **Đính kèm ZNS & Auto-reply Tags (nếu phù hợp)**:
 5. **Rà soát tuân thủ Zalo OA / ZNS**:
 
-## Tài liệu bên trong
+## Inside This Skill / Tài liệu bên trong
 
-- [skills/ai-zalo-assistant/SKILL.md](./skills/ai-zalo-assistant/SKILL.md) - Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
-- [skills/ai-zalo-assistant/references/templates.md](./skills/ai-zalo-assistant/references/templates.md) - Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
+- [skills/ai-zalo-assistant/SKILL.md](./skills/ai-zalo-assistant/SKILL.md) - Operating manual, Smart Defaults, output blueprint, and validation checklist.
+- [skills/ai-zalo-assistant/references/templates.md](./skills/ai-zalo-assistant/references/templates.md) - Copy-ready English & Vietnamese templates and worked examples.
 
 ---
 
-## Cài đặt (Installation)
+## Installation / Cài đặt
 
 ```bash
 git clone https://github.com/vbc-official/ai-zalo-assistant.git
 ```
 
-### Antigravity (dạng Plugin)
-Chép thư mục `ai-zalo-assistant/` vào:
+### Antigravity (Plugin)
+Copy `ai-zalo-assistant/` into your plugins directory / Chép thư mục `ai-zalo-assistant/` vào:
 - **Windows:** `%USERPROFILE%\.gemini\config\plugins\ai-zalo-assistant\`
 - **macOS / Linux:** `~/.gemini/config/plugins/ai-zalo-assistant/`
 
-### Antigravity / Gemini CLI / Claude Code / Codex / Cursor (dạng Skill độc lập)
-Chép thư mục `skills/ai-zalo-assistant/` vào thư mục skills tương ứng (`~/.gemini/config/skills/`, `~/.claude/skills/`, hoặc `.agents/skills/` trong dự án).
+### Antigravity / Gemini CLI / Claude Code / Codex / Cursor (Standalone Skill)
+Copy `skills/ai-zalo-assistant/` into `~/.gemini/config/skills/`, `~/.claude/skills/`, or `.agents/skills/` in your project.
 
 ---
 
-## Giấy phép
+## License / Giấy phép
 
-Phát hành theo giấy phép **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
-Thuộc bộ sưu tập [vbc-official/ai-skills](https://github.com/vbc-official/ai-skills).
+Released under the **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (VBC).
+Part of [vbc-official/ai-skills](https://github.com/vbc-official/ai-skills).
