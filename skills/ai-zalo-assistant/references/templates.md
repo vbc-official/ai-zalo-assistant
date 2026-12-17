@@ -59,7 +59,7 @@ Hiện kho bên em còn đúng {{stock_left}} suất ưu đãi {{promo_detail}} 
 **Ngữ cảnh đầu vào:**
 - Kênh: Zalo OA của shop thời trang nữ.
 - Khách nhắn: *"Váy lụa mã VL02 giá sao shop? Có màu kem size M không? Mình ở Hà Nội ship mấy ngày?"*
-- Dữ liệu shop: Giá 590.000đ, freeship từ 500k, màu kem size M còn 2 chiếc, ship nội thành Hà Nội 1–2 ngày.
+- Dữ liệu shop: Giá 590.000đ, freeship từ 500k, màu kem size M còn 2 chiếc, ship nội thành Hà Nội 1-2 ngày.
 
 **Đầu ra chuẩn:**
 - **Tag đề xuất**: `#quan-tam-VL02` `#size-M` `#ha-noi`
@@ -69,7 +69,7 @@ Dạ em chào Chị ạ, cảm ơn Chị đã quan tâm mẫu Váy lụa VL02 b�
 
 Hiện mẫu VL02 đang có giá 590.000đ và màu Kem size M bên em vẫn còn sẵn 2 chiếc ạ. Đơn từ 500k nên Chị được miễn phí vận chuyển hoàn toàn luôn ạ.
 
-Chị ở Hà Nội thì bên em gửi hỏa tốc trong ngày hoặc giao tiêu chuẩn 1–2 ngày là Chị nhận được. Em giữ trước size M màu Kem cho Chị nha, Chị cho em xin địa chỉ và SĐT để lên đơn nhé ạ!
+Chị ở Hà Nội thì bên em gửi hỏa tốc trong ngày hoặc giao tiêu chuẩn 1-2 ngày là Chị nhận được. Em giữ trước size M màu Kem cho Chị nha, Chị cho em xin địa chỉ và SĐT để lên đơn nhé ạ!
 ```
 - **Follow-up sau 24h (nếu chưa trả lời)**:
 ```text
