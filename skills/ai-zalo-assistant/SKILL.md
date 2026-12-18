@@ -1,7 +1,7 @@
 ---
 name: ai-zalo-assistant
 description: >-
-  Use when applying AI Zalo Assistant: Soạn câu trả lời cho khách hàng trên Zalo OA và Zalo cá nhân với văn phong ngắn gọn, thân thiện, chuẩn xưng hô Việt Nam, kèm kịch bản chốt đơn, xử lý khiếu nại/hoàn hàng, mẫu ZNS và chuỗi chăm sóc tự động.
+  Use when you need to draft customer support replies for Zalo OA and chat | Kích hoạt khi cần soạn câu trả lời cho khách hàng trên Zalo.
 ---
 
 # AI Zalo Assistant

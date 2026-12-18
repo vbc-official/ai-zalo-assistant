@@ -56,6 +56,14 @@ Copy `skills/ai-zalo-assistant/` into `~/.gemini/config/skills/`, `~/.claude/ski
 - *"Cần soạn kịch bản tư vấn chốt đơn nhanh, gửi link thanh toán/xác nhận địa chỉ giao hàng"*
 - *"Xử lý các tình huống nhạy cảm: khách phàn nàn giao trễ, hàng lỗi, yêu cầu đổi trả/hoàn tiền hoặc đánh giá tiêu cực"*
 
+## English Overview & Agent Prompts
+
+- **Summary:** Draft customer support replies for Zalo OA and chat
+- **Target Audience:** Customer Support
+- **Operating Manual:** See [skills/ai-zalo-assistant/SKILL.md](./skills/ai-zalo-assistant/SKILL.md) for full English/Vietnamese instructions, smart defaults, and validation checklists.
+- **Sample English Prompts:**
+- *"Use ai-zalo-assistant to draft customer support replies for Zalo OA and chat."*
+
 ---
 
 ## License / Giấy phép
