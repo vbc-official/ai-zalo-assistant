@@ -1,14 +1,7 @@
 ---
 name: ai-zalo-assistant
-description: Soạn câu trả lời cho khách hàng trên Zalo OA và Zalo cá nhân với văn phong ngắn gọn, thân thiện, chuẩn xưng hô Việt Nam, kèm kịch bản chốt đơn, xử lý khiếu nại/hoàn hàng, mẫu ZNS và chuỗi chăm sóc tự động.
-metadata:
-  code: AI-21
-  title: "AI Zalo Assistant"
-  group: "Việt Nam"
-  priority: null
-  target_users: "Đội chăm sóc khách hàng"
-  menu_categories: ["E-commerce", "Automation", "Made for Vietnam"]
-  version: "1.0.0"
+description: >-
+  Use when applying AI Zalo Assistant: Soạn câu trả lời cho khách hàng trên Zalo OA và Zalo cá nhân với văn phong ngắn gọn, thân thiện, chuẩn xưng hô Việt Nam, kèm kịch bản chốt đơn, xử lý khiếu nại/hoàn hàng, mẫu ZNS và chuỗi chăm sóc tự động.
 ---
 
 # AI Zalo Assistant
